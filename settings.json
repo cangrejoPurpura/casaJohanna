@@ -16,9 +16,9 @@
   "aoRadius": 0.28,
   "aoDenoise": 10,
   "aoSamples": 12,
-  "ledEnabled": true,
+  "ledEnabled": false,
   "ledTemp": 4500,
-  "ledIntensity": 3.5,
+  "ledIntensity": 0.0,
   "melamines": {
     "H3171_ST12_Roble_Kendal_encerado": {
       "albedo": 1.0,
